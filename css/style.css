@@ -1,0 +1,109 @@
+/* Font dan Body Utama */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f8f9fa;
+  padding-top: 56px;
+}
+
+/* Hero Section */
+.hero-section {
+  height: 60vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../images/hero-background.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+/* Kartu Buah */
+.fruit-card {
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  border: none;
+}
+.fruit-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
+.fruit-card .card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Garis Pemisah */
+hr {
+  border-top: 2px solid #198754;
+}
+
+/* --- STYLE UNTUK HALAMAN LOGIN & SIGNUP --- */
+.auth-body {
+  padding-top: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  background-image: url("../images/login-bg.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.auth-container {
+  max-width: 450px;
+  width: 100%;
+  padding: 20px;
+}
+
+.auth-form-wrapper {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  /* Animasi fade in */
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.auth-title {
+  font-weight: 700;
+  color: #333;
+}
+
+.auth-form-wrapper .form-control {
+  border-radius: 10px;
+  padding: 12px 15px;
+  height: auto;
+}
+
+.auth-form-wrapper .form-floating label {
+  padding: 1rem 0.75rem;
+}
+
+.auth-form-wrapper .btn {
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.auth-form-wrapper a {
+  color: #198754;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-form-wrapper a:hover {
+  text-decoration: underline;
+}
